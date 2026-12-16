@@ -21,7 +21,11 @@ set(VPP_APPID "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" CACHE PATH "The unique ID o
 set(VPP_BUILD_TAG "${CVP_BUILD_TAG}" CACHE STRING "The current tag of the project" FORCE)
 set(VPP_ABOUT_FILE "${CMAKE_CURRENT_SOURCE_DIR}/resource/About.txt" CACHE PATH "The about file to add to the distribution" FORCE)
 set(VPP_CHANGELOG_FILE "${CMAKE_CURRENT_SOURCE_DIR}/resource/ChangeLog.txt" CACHE PATH "The changelog file to add to the distribution" FORCE)
+# Installer images (by default, the Ircam logos of the packager)
 set(VPP_ICON_FILE "${CMAKE_CURRENT_SOURCE_DIR}/resource/my-logo.png" CACHE PATH "The icon file to add to the distribution" FORCE)
+set(VPP_ICON_DARK_FILE "${CMAKE_CURRENT_SOURCE_DIR}/resource/my-logo-dark.png" CACHE PATH "The icon file to add to the distribution in dark mode (macOS)" FORCE)
+set(VPP_WIZARD_IMAGE_FILE "${CMAKE_CURRENT_SOURCE_DIR}/resource/my-wizard-image.bmp" CACHE PATH "The image file of the welcome and finish pages of the installer (Windows)" FORCE)
+set(VPP_WIZARD_SMALL_IMAGE_FILE "${CMAKE_CURRENT_SOURCE_DIR}/resource/my-wizard-small-image.bmp" CACHE PATH "The image file of the other pages of the installer (Windows)" FORCE)
 set(VPP_DIR "${CMAKE_CURRENT_SOURCE_DIR}/package" CACHE PATH "The directory of the package" FORCE)
 # Windows Signing Properties
 set(VPP_CODESIGN_WINDOWS_KEYFILE "" CACHE PATH "The Windows (.pfx) certificate file")
